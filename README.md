@@ -44,8 +44,8 @@ Some of my work, especially projects completed in C++ and Python coursework, is 
         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoQnN3V2UUwgjxaDcnlBJOA1fO1nkC2s63_A&s" width="25" alt="Rust" />
       </td>
       <td align="center">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/N8n-logo-new.svg/1280px-N8n-logo-new.svg.png" width="25" alt="n8n" />
-        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Cursor_logo.svg/3840px-Cursor_logo.svg.png" width="25" alt="Cursor" />
+        <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/n8n-icon.png" width="25" alt="n8n" />
+        <img src="https://img.icons8.com/color/512/cursor-ai.png" width="25" alt="Cursor" />
         <img src="https://cdn.worldvectorlogo.com/logos/claude-logo.svg" width="25" alt="Claude" />
       </td>
     </tr>
