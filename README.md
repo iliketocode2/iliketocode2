@@ -1,7 +1,7 @@
 
 ## Hi, I'm Will!
 
-I'm currently a Process Automation Intern at The Charles Stark Draper Laboratory. This past school year I worked as a Research Technology Intern at Tufts Technology Services (TTS), where I developed Open OnDemand web interfaces and an Rclone app for the Tufts HPC cluster. I'm the Project Lead for the [CubeSat team at Tufts](https://tufts-cubesat.vercel.app/) where we're working to develop a Low Earth Orbit imaging satellite.
+I'm currently a Process Automation Intern at The Charles Stark Draper Laboratory. Last school year I worked as a Research Technology Intern at Tufts Technology Services (TTS), where I developed Open OnDemand web interfaces and an Rclone app for the Tufts HPC cluster. I'm the Project Lead for the [CubeSat team at Tufts](https://tufts-cubesat.vercel.app/) where we're working to develop a Low Earth Orbit imaging satellite.
 
 On the side, I do various engineering and web dev projects (including my work at [JumboCode](https://jumbocode.org/)!). Check out some cool stuff [on my website](https://www.goldmanwilliam.com/) and on [Devpost](https://devpost.com/goldmanwilliam3?ref_content=user-portfolio&ref_feature=portfolio&ref_medium=global-nav).
 
